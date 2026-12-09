@@ -38,13 +38,6 @@ I enjoy transforming ideas into practical digital products, designing clean arch
 
 ## 🚀 Featured Projects
 
-### 🏨 Hedonnia
-**SaaS · Hotel & Room Booking**
-
-A booking platform designed to help users discover and book rooms while helping accommodation providers manage their reservations.
-
-[Visit Hedonnia](https://hedonnia.com)
-
 ### 📦 PromptBox
 **Developer Productivity · VS Code Extension**
 
