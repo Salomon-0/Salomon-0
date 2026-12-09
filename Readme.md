@@ -98,31 +98,6 @@ A technical exercise focused on backend reliability.
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Salomon-0&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Salomon-0&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Salomon-0&theme=github-dark-blue&hide_border=true" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Salomon-0&theme=github-compact&hide_border=true" />
-</p>
-
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Salomon-0&theme=darkhub&no-frame=true&row=1&column=6" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 <p align="center">
