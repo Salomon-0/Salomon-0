@@ -1,48 +1,30 @@
-# 👋 Hi, I'm Salomon LARY
+# Hey There! 👋
 
-### Full Stack Developer | React • TypeScript • Next.js • Node.js
+I'm Salomon - a **Full Stack Developer** passionate about building modern, scalable and user-friendly web applications.
 
-I’m a Full Stack Developer passionate about building modern, scalable and user-focused web applications.
+Check out my [GitHub repositories](https://github.com/Salomon-0).
 
-I enjoy transforming ideas into practical digital products, designing clean architectures and continuously exploring new technologies.
-
-🌍 Based in Madagascar · Open to international remote opportunities.
-
-- 💻 Working with React, Next.js, TypeScript and Node.js.
-- 🧠 Interested in software architecture, AI-assisted development and scalable applications.
-- 🚀 Always learning, building and improving.
-
-**Languages:** 🇫🇷 French · 🇬🇧 English
-
----
-
-## 🛠️ Tech Stack & Tools
-
+### 🛠️ Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mongodb,prisma,python" />
-   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux" />
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,nodejs,nestjs,express,postgres,mongodb,python,git,github,docker,vscode" />
 </p>
+
+### 📊 GitHub Stats
+
+<details>
+  <summary>⚡ Show my GitHub Stats</summary>
+  <br />
+
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Salomon-0&show_icons=true&theme=github_dark&hide_border=true)
+
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Salomon-0&layout=compact&theme=github_dark&hide_border=true)
+
+  ![GitHub Streak](https://streak-stats.demolab.com?user=Salomon-0&theme=github-dark-blue&hide_border=true)
+</details>
 
 ---
 
+**Let's build something great together!** 🚀
 
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/Salomon-0">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/salomon-lary-81990a2b5/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <i>"Great software is built with curiosity, consistency and attention to detail."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Salomon--0-181717?style=flat&logo=github)](https://github.com/Salomon-0)
