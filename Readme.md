@@ -8,7 +8,6 @@ I enjoy transforming ideas into practical digital products, designing clean arch
 
 🌍 Based in Madagascar · Open to international remote opportunities.
 
-- 🔭 Currently building **Hedonnia**, a room-booking SaaS platform.
 - 💻 Working with React, Next.js, TypeScript and Node.js.
 - 🧠 Interested in software architecture, AI-assisted development and scalable applications.
 - 🚀 Always learning, building and improving.
@@ -19,84 +18,15 @@ I enjoy transforming ideas into practical digital products, designing clean arch
 
 ## 🛠️ Tech Stack & Tools
 
-### Frontend
+
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" />
-</p>
-
-### Backend & Databases
-<p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mongodb,prisma,python" />
-</p>
-
-### Tools & Workflow
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux" />
+   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
-
-### 📦 PromptBox
-**Developer Productivity · VS Code Extension**
-
-A prompt library for AI coding assistants such as Claude Code, Cursor and GitHub Copilot.
-
-- Searchable prompt library
-- Dynamic prompt variables
-- Copy and insert into editor
-- Import / Export JSON
-
-[View Repository](https://github.com/Salomon-0/promptbox)
-
-### 🔐 Grantly
-**TypeScript · Node.js · Authorization**
-
-A fully typed roles and permissions library for Node.js.
-
-- Role inheritance
-- Wildcard permissions
-- Ownership rules
-- Multi-tenant authorization
-- NestJS, Express and Fastify adapters
-
-[View Repository](https://github.com/Salomon-0/grantly)
-
-### 🌍 Moov.On
-**React · TypeScript · Tailwind CSS**
-
-A web application concept for discovering and registering for activities across Madagascar.
-
-[View Repository](https://github.com/Salomon-0/Moov-on-web)
-
-### 🛒 E-Commerce Application
-**React · TypeScript · Node.js · PostgreSQL**
-
-A full-stack e-commerce project with a responsive frontend and REST API backend.
-
-- Product management
-- Shopping cart
-- Product variants
-- API integration
-- Prisma ORM and PostgreSQL
-
-[Frontend](https://github.com/Salomon-0/E-commerce-test-front) · [Backend](https://github.com/Salomon-0/backend-ecomerce)
-
-### 🧪 TanaImmo Technical Challenge
-**Node.js · Webhooks · Reliability**
-
-A technical exercise focused on backend reliability.
-
-- Webhook idempotency
-- Retry and exponential backoff
-- Error handling
-- SQL query optimization
-- Automated tests
-
-[View Repository](https://github.com/Salomon-0/tanaimmo-test-technique)
-
----
 
 ## 🤝 Let's Connect
 
